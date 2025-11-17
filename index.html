@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clean Minimal Card</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:#f2f4f8;
+      font-family:Arial, Helvetica, sans-serif;
+      padding:24px;
+    }
+
+    .card{
+      width:300px;
+      background:#fff;
+      border-radius:16px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.08);
+      overflow:hidden;
+      transition:.2s ease-in-out;
+    }
+    .card:hover{
+      transform:translateY(-6px);
+      box-shadow:0 14px 28px rgba(0,0,0,0.12);
+    }
+
+    .card img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      background:#e5e7eb;
+    }
+
+    .content{
+      padding:16px;
+    }
+
+    .title{
+      font-size:1.1rem;
+      font-weight:bold;
+      margin-bottom:6px;
+      color:#1a1a1a;
+    }
+
+    .subtitle{
+      font-size:0.85rem;
+      color:#6b7280;
+      margin-bottom:12px;
+    }
+
+    .description{
+      font-size:0.95rem;
+      line-height:1.4;
+      color:#374151;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1500&auto=format&fit=crop" alt="Nature forest">
+    <div class="content">
+      <div class="title">Nature Escape</div>
+      <div class="subtitle">Travel · Outdoor</div>
+      <p class="description">Experience peaceful trails, fresh air, and the calming sound of nature. Perfect for weekend getaways and solo adventures.</p>
+    </div>
+  </div>
+
+</body>
+</html>
